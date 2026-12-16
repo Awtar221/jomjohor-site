@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "me.movemyway.app",
+      "sha256_cert_fingerprints": [
+        "F2:53:17:03:9A:3A:25:A6:11:69:12:33:F0:4E:6C:21:A1:88:B2:E7:BA:AA:1D:8E:AC:E5:58:46:77:CC:BE:36",
+        "60:EE:2F:63:23:AD:00:45:FD:1B:C3:81:D9:6D:C9:B5:F8:91:9E:E6:67:B4:DC:7D:1B:4B:42:5E:A4:59:F0:BD"
+      ]
+    }
+  }
+]
