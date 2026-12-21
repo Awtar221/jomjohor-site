@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "me.jomjohor.app",
+      "sha256_cert_fingerprints": ["28:9C:9E:87:A2:57:03:7A:CA:C2:7D:93:28:66:30:8F:08:18:B8:62:59:BA:89:A0:43:26:25:F7:58:EB:1E:87"]
+    }
+  }
+]
