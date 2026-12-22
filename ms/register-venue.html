@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daftarkan tempat anda | JomJohor</title>
+  <meta name="description" content="Ceritakan kepada JomJohor tentang kedai, tarikan pelancong atau tempat penginapan anda di Johor. Penyenaraian percuma.">
+  <meta name="theme-color" content="#CE1126">
+  <link rel="icon" href="/assets/img/favicon-96.png" type="image/png" sizes="96x96">
+  <link rel="stylesheet" href="/css/home.css">
+  <script src="/js/register.js" defer></script>
+  <!-- i18n:seo -->
+  <link rel="canonical" href="https://jomjohor.me/ms/register-venue">
+  <link rel="alternate" hreflang="en" href="https://jomjohor.me/register-venue">
+  <link rel="alternate" hreflang="ms" href="https://jomjohor.me/ms/register-venue">
+  <link rel="alternate" hreflang="zh-Hans" href="https://jomjohor.me/zh/register-venue">
+  <link rel="alternate" hreflang="ta" href="https://jomjohor.me/ta/register-venue">
+  <link rel="alternate" hreflang="x-default" href="https://jomjohor.me/register-venue">
+  <!-- /i18n:seo -->
+</head>
+<body class="bg-cream text-ink font-sans text-[17px] leading-relaxed">
+  <header class="bg-sky">
+    <nav class="wrap flex items-center justify-between py-3" aria-label="Navigasi utama">
+      <a href="/ms" class="flex min-h-12 items-center gap-2 text-xl font-extrabold">
+        <img src="/assets/img/logo@192.webp" alt="" width="40" height="40" class="rounded-xl">JomJohor
+      </a>
+      <a class="navlink flex" href="/ms">Laman utama</a>
+    </nav>
+  </header>
+  <main class="wrap max-w-3xl py-12">
+    <h1 class="h2">Ceritakan tentang tempat anda</h1>
+    <p class="mt-4 text-inksoft">Mengusahakan kedai, kafe, tarikan pelancong atau penginapan di Johor? Hantarkan butirannya kepada kami. Setiap permintaan disemak oleh kakitangan sebelum disenaraikan, dan penyenaraian ini percuma.</p>
+
+    <form class="mt-10 space-y-5" data-register>
+      <label class="field"><span>Nama tempat anda</span>
+        <input type="text" name="venueName" autocomplete="organization" required><small data-error="venueName" data-error-message="Sila masukkan nama tempat anda."></small>
+      </label>
+      <label class="field"><span>Nombor pendaftaran perniagaan</span> <span class="font-medium text-subtext">(pilihan)</span>
+        <input type="text" name="registrationNo"><small data-error="registrationNo"></small>
+      </label>
+      <label class="field"><span>Alamat</span>
+        <input type="text" name="address" autocomplete="street-address" required><small data-error="address" data-error-message="Sila masukkan alamat penuh tempat anda."></small>
+      </label>
+      <label class="field"><span>Pekan atau bandar</span>
+        <input type="text" name="city" autocomplete="address-level2" required><small data-error="city" data-error-message="Sila masukkan bandar atau pekan."></small>
+      </label>
+      <label class="field"><span>Negeri</span>
+        <select name="state" required><option value="">Pilih negeri</option><option selected>Johor</option><option>Kedah</option><option>Kelantan</option><option>Melaka</option><option>Negeri Sembilan</option><option>Pahang</option><option>Perak</option><option>Perlis</option><option>Pulau Pinang</option><option>Sabah</option><option>Sarawak</option><option>Selangor</option><option>Terengganu</option><option>Kuala Lumpur</option><option>Labuan</option><option>Putrajaya</option></select><small data-error="state" data-error-message="Sila pilih negeri."></small>
+      </label>
+      <label class="field"><span>Nama anda</span>
+        <input type="text" name="contactName" autocomplete="name" required><small data-error="contactName" data-error-message="Sila masukkan nama orang untuk dihubungi."></small>
+      </label>
+      <label class="field"><span>E-mel</span>
+        <input type="email" name="contactEmail" autocomplete="email" required><small data-error="contactEmail" data-error-message="Sila masukkan alamat e-mel yang sah."></small>
+      </label>
+      <label class="field"><span>Telefon</span>
+        <input type="tel" name="contactPhone" autocomplete="tel" required><small data-error="contactPhone" data-error-message="Sila masukkan nombor telefon yang sah."></small>
+      </label>
+      <label class="field"><span>Apakah yang patut diketahui oleh pelawat?</span> <span class="font-medium text-subtext">(pilihan)</span>
+        <textarea name="notes" rows="4"></textarea>
+      </label>
+      <p class="text-base text-subtext"><span>Kami menggunakan butiran ini hanya untuk menyemak permintaan dan membalas kepada anda. Lihat</span> <a class="underline" href="/ms/privacy">Privasi</a>.</p>
+      <p class="font-bold text-red" role="alert" data-status data-invalid="Beberapa butiran perlu dibetulkan sebelum permintaan boleh dihantar." data-unavailable="Kami tidak dapat menerima permintaan buat masa ini. Sila cuba lagi kemudian." data-save-error="Permintaan anda tidak dapat disimpan sebentar tadi. Sila cuba lagi sebentar lagi." data-error-message="Permintaan tidak dapat dihantar. Sila cuba lagi." data-connection-error="Kami tidak dapat menghubungi pelayan. Semak sambungan anda dan cuba lagi."></p>
+      <button class="btn btn-red btn-lg" type="submit" data-sending="Sedang menghantar...">Hantar permintaan</button>
+    </form>
+
+    <div class="mt-10 card p-6" data-done hidden tabindex="-1">
+      <h2 class="h3">Permintaan diterima</h2>
+      <p><span>Nombor rujukan anda ialah</span> <b data-reference></b><span>. Simpan nombor ini jika anda perlu membuat susulan.</span></p>
+      <p data-emailed hidden><span>Kami juga telah menghantar e-mel pengesahan kepada</span> <b data-email></b><span>. Semak folder spam jika anda tidak menjumpainya.</span></p>
+    </div>
+    <noscript><p class="mt-6 font-bold">Sila hidupkan JavaScript untuk menghantar borang ini.</p></noscript>
+  </main>
+  <footer class="py-8 text-center">
+    <p class="px-5 text-sm text-subtext">© 2026 Raffles University. Developed by Data & AI Center of Excellence, Raffles University. All rights reserved.<br><span>Hubungi kami:</span> <a class="underline" href="mailto:ngchoonching@raffles-university.edu.my">ngchoonching@raffles-university.edu.my</a></p>
+    <!-- i18n:switcher -->
+    <nav class="language-switcher" aria-label="Bahasa">
+      <a href="/register-venue" lang="en" hreflang="en">English</a>
+      <a href="/ms/register-venue" lang="ms" hreflang="ms" aria-current="page">Bahasa Melayu</a>
+      <a href="/zh/register-venue" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+      <a href="/ta/register-venue" lang="ta" hreflang="ta">தமிழ்</a>
+    </nav>
+    <!-- /i18n:switcher -->
+  </footer>
+</body>
+</html>
