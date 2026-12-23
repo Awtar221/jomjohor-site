@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>登记您的场所 | JomJohor</title>
+  <meta name="description" content="向 JomJohor 介绍您在 Johor 的商店、景点或住宿场所。免费收录。">
+  <meta name="theme-color" content="#CE1126">
+  <link rel="icon" href="/assets/img/favicon-96.png" type="image/png" sizes="96x96">
+  <link rel="stylesheet" href="/css/home.css">
+  <script src="/js/register.js" defer></script>
+  <!-- i18n:seo -->
+  <link rel="canonical" href="https://jomjohor.me/zh/register-venue">
+  <link rel="alternate" hreflang="en" href="https://jomjohor.me/register-venue">
+  <link rel="alternate" hreflang="ms" href="https://jomjohor.me/ms/register-venue">
+  <link rel="alternate" hreflang="zh-Hans" href="https://jomjohor.me/zh/register-venue">
+  <link rel="alternate" hreflang="ta" href="https://jomjohor.me/ta/register-venue">
+  <link rel="alternate" hreflang="x-default" href="https://jomjohor.me/register-venue">
+  <!-- /i18n:seo -->
+</head>
+<body class="bg-cream text-ink font-sans text-[17px] leading-relaxed">
+  <header class="bg-sky">
+    <nav class="wrap flex items-center justify-between py-3" aria-label="主导航">
+      <a href="/zh" class="flex min-h-12 items-center gap-2 text-xl font-extrabold">
+        <img src="/assets/img/logo@192.webp" alt="" width="40" height="40" class="rounded-xl">JomJohor
+      </a>
+      <a class="navlink flex" href="/zh">首页</a>
+    </nav>
+  </header>
+  <main class="wrap max-w-3xl py-12">
+    <h1 class="h2">向我们介绍您的场所</h1>
+    <p class="mt-4 text-inksoft">您在 Johor 经营商店、咖啡馆、旅游景点或住宿场所吗？欢迎提交资料。每项申请均由工作人员审核后才会收录，且收录免费。</p>
+
+    <form class="mt-10 space-y-5" data-register>
+      <label class="field"><span>场所名称</span>
+        <input type="text" name="venueName" autocomplete="organization" required><small data-error="venueName" data-error-message="请输入场所名称。"></small>
+      </label>
+      <label class="field"><span>商业注册编号</span> <span class="font-medium text-subtext">（选填）</span>
+        <input type="text" name="registrationNo"><small data-error="registrationNo"></small>
+      </label>
+      <label class="field"><span>地址</span>
+        <input type="text" name="address" autocomplete="street-address" required><small data-error="address" data-error-message="请输入场所的完整地址。"></small>
+      </label>
+      <label class="field"><span>城镇或城市</span>
+        <input type="text" name="city" autocomplete="address-level2" required><small data-error="city" data-error-message="请输入城市或城镇。"></small>
+      </label>
+      <label class="field"><span>州属</span>
+        <select name="state" required><option value="">选择州属</option><option selected>Johor</option><option>Kedah</option><option>Kelantan</option><option>Melaka</option><option>Negeri Sembilan</option><option>Pahang</option><option>Perak</option><option>Perlis</option><option>Pulau Pinang</option><option>Sabah</option><option>Sarawak</option><option>Selangor</option><option>Terengganu</option><option>Kuala Lumpur</option><option>Labuan</option><option>Putrajaya</option></select><small data-error="state" data-error-message="请选择州属。"></small>
+      </label>
+      <label class="field"><span>您的姓名</span>
+        <input type="text" name="contactName" autocomplete="name" required><small data-error="contactName" data-error-message="请输入联系人姓名。"></small>
+      </label>
+      <label class="field"><span>电子邮件</span>
+        <input type="email" name="contactEmail" autocomplete="email" required><small data-error="contactEmail" data-error-message="请输入有效的电子邮件地址。"></small>
+      </label>
+      <label class="field"><span>电话号码</span>
+        <input type="tel" name="contactPhone" autocomplete="tel" required><small data-error="contactPhone" data-error-message="请输入有效的电话号码。"></small>
+      </label>
+      <label class="field"><span>访客需要了解什么？</span> <span class="font-medium text-subtext">（选填）</span>
+        <textarea name="notes" rows="4"></textarea>
+      </label>
+      <p class="text-base text-subtext"><span>我们仅使用这些资料审核您的申请并回复您。请参阅</span> <a class="underline" href="/zh/privacy">隐私</a>.</p>
+      <p class="font-bold text-red" role="alert" data-status data-invalid="部分资料需要更正后才能提交。" data-unavailable="暂时无法接收申请，请稍后重试。" data-save-error="暂时无法保存您的申请，请稍后重试。" data-error-message="提交失败，请重试。" data-connection-error="无法连接服务器，请检查网络后重试。"></p>
+      <button class="btn btn-red btn-lg" type="submit" data-sending="正在提交…">提交申请</button>
+    </form>
+
+    <div class="mt-10 card p-6" data-done hidden tabindex="-1">
+      <h2 class="h3">申请已收到</h2>
+      <p><span>您的参考编号为</span> <b data-reference></b><span>。请保留此编号，以便日后跟进。</span></p>
+      <p data-emailed hidden><span>我们也已向以下邮箱发送确认邮件：</span> <b data-email></b><span>。若未收到，请查看垃圾邮件文件夹。</span></p>
+    </div>
+    <noscript><p class="mt-6 font-bold">请启用 JavaScript 以提交此表单。</p></noscript>
+  </main>
+  <footer class="py-8 text-center">
+    <p class="px-5 text-sm text-subtext">© 2026 Raffles University. Developed by Data & AI Center of Excellence, Raffles University. All rights reserved.<br><span>联系方式：</span> <a class="underline" href="mailto:ngchoonching@raffles-university.edu.my">ngchoonching@raffles-university.edu.my</a></p>
+    <!-- i18n:switcher -->
+    <nav class="language-switcher" aria-label="语言">
+      <a href="/register-venue" lang="en" hreflang="en">English</a>
+      <a href="/ms/register-venue" lang="ms" hreflang="ms">Bahasa Melayu</a>
+      <a href="/zh/register-venue" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">中文</a>
+      <a href="/ta/register-venue" lang="ta" hreflang="ta">தமிழ்</a>
+    </nav>
+    <!-- /i18n:switcher -->
+  </footer>
+</body>
+</html>
