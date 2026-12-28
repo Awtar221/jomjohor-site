@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JomJohor，随心探索 Johor</title>
+  <meta name="description" content="JomJohor 是一款 Johor 旅游应用，可在浏览器或 Android 上使用。寻找景点、阅读故事、玩简短问答、收集护照印章，不久后还能边走边听。">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JomJohor">
+  <meta property="og:locale" content="zh_MY">
+  <meta property="og:title" content="JomJohor，随心探索 Johor">
+  <meta property="og:description" content="探索 Johor 各处的故事、问答和护照印章。即将登陆 Android。">
+  <meta property="og:image" content="/assets/img/logo.png">
+  <meta name="theme-color" content="#CE1126">
+  <link rel="icon" href="/assets/img/favicon-96.png" type="image/png" sizes="96x96">
+  <link rel="preload" href="/assets/fonts/PlusJakartaSans-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/PlusJakartaSans-Medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/home.css">
+  <script type="module" src="/js/home.js"></script>
+  <!-- i18n:seo -->
+  <link rel="canonical" href="https://jomjohor.me/zh">
+  <link rel="alternate" hreflang="en" href="https://jomjohor.me/">
+  <link rel="alternate" hreflang="ms" href="https://jomjohor.me/ms">
+  <link rel="alternate" hreflang="zh-Hans" href="https://jomjohor.me/zh">
+  <link rel="alternate" hreflang="ta" href="https://jomjohor.me/ta">
+  <link rel="alternate" hreflang="x-default" href="https://jomjohor.me/">
+  <!-- /i18n:seo -->
+</head>
+
+<body class="bg-cream text-ink font-sans text-[17px] leading-relaxed overflow-x-clip">
+  <a class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 btn btn-red" href="#main">跳至主要内容</a>
+
+  <svg width="0" height="0" class="absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#63C3F2"/><stop offset=".35" stop-color="#8FE3B0"/>
+        <stop offset=".6" stop-color="#F7D54A"/><stop offset="1" stop-color="#CE1126"/>
+      </linearGradient>
+      <symbol id="star" viewBox="0 0 48 48">
+        <path d="M24 5l5.6 11.6 12.7 1.7-9.3 8.9 2.3 12.6L24 33.700l-11.300 6.100 2.300-12.600-9.300-8.900 12.700-1.700z" fill="url(#rainbow)" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="relative z-20 bg-sky">
+    <nav class="wrap flex items-center justify-between gap-4 py-3" aria-label="主导航">
+      <a href="/zh" class="flex min-h-12 items-center gap-2 text-xl font-extrabold">
+        <img src="/assets/img/logo@192.webp" alt="" width="40" height="40" class="rounded-xl">JomJohor
+      </a>
+      <div class="flex items-center gap-1">
+        <a class="navlink hidden sm:flex" href="#walk">应用</a>
+        <a class="navlink hidden sm:flex" href="#gems">宝藏景点</a>
+        <a class="navlink hidden md:flex" href="#faq">常见问题</a>
+        <a class="btn btn-red" href="#listen">试听故事</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- hero -->
+    <section class="hero relative bg-gradient-to-b from-sky via-sky to-cream">
+      <svg class="bunting" viewBox="0 0 1200 90" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+        <path d="M-10 8 Q300 70 600 24 T1210 14" fill="none" stroke="#002B7F" stroke-opacity=".45" stroke-width="2"/>
+        <g class="flags"></g>
+      </svg>
+
+      <div class="wrap grid items-center gap-10 pt-24 pb-16 lg:grid-cols-[.9fr_1.1fr] lg:pt-28">
+        <div class="relative z-10">
+          <h1 class="display display-hero" data-split>Jom！徒步探索 Johor。</h1>
+          <p class="mt-6 max-w-[34ch] text-xl text-inksoft" data-hero>找个景点，听听它的故事，回答三个简单问题，再为护照盖个章。</p>
+          <div class="mt-8" data-hero>
+            <div class="hero-cta">
+              <a class="btn btn-red btn-lg" id="open-app" href="https://app.jomjohor.me/"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 2.6 15.2 0 18M12 3c-2.6 2.8-2.6 15.2 0 18"/></svg><span>在浏览器中打开</span></a>
+              <a class="btn btn-navy btn-lg" href="https://github.com/Awtar221/jomjohor-site/releases/latest/download/jomjohor.apk"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span>下载 Android 版</span></a>
+            </div>
+            <p class="mt-2 text-base"><a class="underline" href="https://github.com/Awtar221/jomjohor-site/releases/latest/download/jomjohor-32bit.apk">较旧的 32 位 Android 手机？请下载此文件</a></p>
+            <div class="mt-3 flex flex-wrap gap-x-6 gap-y-1">
+              <a class="peek" href="#walk"><span class="peek-dot"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 18h2"/></svg></span><span>看看应用</span></a>
+              <a class="peek" href="#listen"><span class="peek-dot"><svg class="size-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span>试听故事</span></a>
+            </div>
+          </div>
+          <p class="mt-5 text-base text-subtext" data-hero>支持 iPhone 和任何手机浏览器。Android 用户还可安装应用（约 120 MB）。</p>
+        </div>
+
+        <div class="popup relative" data-popup>
+          <div class="scene">
+            <div class="plane">
+              <svg class="ground" viewBox="0 0 600 500" aria-hidden="true">
+                <rect width="600" height="500" rx="28" fill="#BFE3B4"/>
+                <path d="M0 440q90-30 170-8t170-6 140 10 120-20v56a28 28 0 0 1-28 28H28A28 28 0 0 1 0 472z" fill="#8FD0EE"/>
+                <g fill="none" stroke="#fff" stroke-linecap="round"><path d="M-10 190q150 40 300 10t320 20" stroke-width="16"/><path d="M290 -10q-20 160 10 260t-10 180" stroke-width="14"/><path d="M90 410q100-90 200-60t230-40" stroke-width="9"/></g>
+                <path d="M90 415C40 330 190 330 162 300S330 210 312 210s90 150 60 155 140-80 120-95" fill="none" stroke="#CE1126" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 16"/>
+                <g fill="#6FB96A"><circle cx="60" cy="90" r="22"/><circle cx="96" cy="108" r="15"/><circle cx="520" cy="120" r="24"/><circle cx="550" cy="150" r="14"/><circle cx="380" cy="70" r="18"/><circle cx="405" cy="82" r="12"/><circle cx="220" cy="110" r="16"/><circle cx="300" cy="380" r="14"/><circle cx="470" cy="330" r="20"/><circle cx="495" cy="350" r="12"/><circle cx="40" cy="260" r="16"/></g>
+                <g stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"><path d="M70 470q12-8 24 0t24 0M380 476q12-8 24 0t24 0"/></g>
+              </svg>
+              <button type="button" class="pop" style="--x:52%;--y:42%;--w:20%" aria-pressed="false" data-title="Bukit Timbalan 上的高塔" data-name="Sultan Ibrahim Building" data-fact="直至 1970 年代，这座建筑曾是 Johor Bahru 最高的建筑，维持了约 30 年。">
+                <span class="standee"><svg viewBox="-4 0 128 122" aria-hidden="true"><g stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke"><path d="M10 120V78h100v42z" fill="#F4E3C1"/><path d="M42 78V26h36v52z" fill="#F4E3C1"/><path d="M36 26l24-22 24 22z" fill="#1F7A5A"/><circle cx="60" cy="44" r="9" fill="#fff" stroke="#002B7F" stroke-width="3"/><rect x="18" y="90" width="8" height="14" rx="4.0" fill="#002B7F"/><rect x="32" y="90" width="8" height="14" rx="4.0" fill="#002B7F"/><rect x="80" y="90" width="8" height="14" rx="4.0" fill="#002B7F"/><rect x="94" y="90" width="8" height="14" rx="4.0" fill="#002B7F"/><rect x="50" y="62" width="8" height="14" rx="4.0" fill="#002B7F"/><rect x="62" y="62" width="8" height="14" rx="4.0" fill="#002B7F"/></g></svg><span class="tag">Ibrahim Building</span></span>
+              </button>
+              <button type="button" class="pop" style="--x:82%;--y:54%;--w:17%" aria-pressed="false" data-title="玻璃寺庙" data-name="Arulmigu Sri Rajakaliamman Glass Temple" data-fact="阳光穿过玻璃，墙壁便闪耀出五彩光芒。">
+                <span class="standee"><svg viewBox="-4 0 128 122" aria-hidden="true"><g stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke"><path d="M16 120V66h88v54z" fill="#BFE6F2"/><path d="M28 66l8-26h48l8 26z" fill="#E7B8DD"/><path d="M42 40l8-22h20l8 22z" fill="#BFE6F2"/><path d="M60 18V6" stroke="#F2B705" stroke-width="5"/><path d="M16 66l22 54 22-54 22 54 22-54" fill="none" stroke="#fff" stroke-width="3"/></g></svg><span class="tag">Glass Temple</span></span>
+              </button>
+              <button type="button" class="pop" style="--x:27%;--y:61%;--w:21%" aria-pressed="false" data-title="The Grand Palace" data-name="Istana Besar (Royal Abu Bakar Museum)" data-fact="宫殿的家具和装饰品远从 London 运来。">
+                <span class="standee"><svg viewBox="-4 0 128 122" aria-hidden="true"><g stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke"><path d="M6 120V70h108v50z" fill="#fff"/><path d="M0 72l18-20h84l18 20z" fill="#1D5FB8"/><path d="M40 52q2-26 20-30 18 4 20 30z" fill="#1D5FB8"/><path d="M60 22V10" stroke="#F2B705" stroke-width="4"/><rect x="16" y="86" width="8" height="14" rx="4.0" fill="#002B7F"/><rect x="32" y="86" width="8" height="14" rx="4.0" fill="#002B7F"/><rect x="48" y="86" width="8" height="14" rx="4.0" fill="#002B7F"/><rect x="64" y="86" width="8" height="14" rx="4.0" fill="#002B7F"/><rect x="80" y="86" width="8" height="14" rx="4.0" fill="#002B7F"/><rect x="96" y="86" width="8" height="14" rx="4.0" fill="#002B7F"/></g></svg><span class="tag">Grand Palace</span></span>
+              </button>
+              <button type="button" class="pop" style="--x:62%;--y:73%;--w:17%" aria-pressed="false" data-title="团结的寺庙" data-name="Johor Bahru Old Chinese Temple" data-fact="每年农历正月，庙里的众神都会在著名的 Chingay 街头游神活动中领队出巡。">
+                <span class="standee"><svg viewBox="-4 0 128 122" aria-hidden="true"><g stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke"><path d="M22 120V70h76v50z" fill="#CE1126"/><path d="M4 70q20-4 28-30h56q8 26 28 30z" fill="#E08A00"/><path d="M26 40q12-2 18-18h32q6 16 18 18z" fill="#E08A00"/><path d="M48 120V88h24v32z" fill="#F2B705"/><circle cx="36" cy="86" r="7" fill="#F2B705"/><circle cx="84" cy="86" r="7" fill="#F2B705"/></g></svg><span class="tag">Old Temple</span></span>
+              </button>
+              <button type="button" class="pop" style="--x:15%;--y:83%;--w:21%" aria-pressed="false" data-title="海边的清真寺" data-name="Sultan Abu Bakar State Mosque" data-fact="礼拜大厅最多可容纳 2,000 人。">
+                <span class="standee"><svg viewBox="-4 0 128 122" aria-hidden="true"><g stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke"><path d="M14 120V62h92v58z" fill="#fff"/><path d="M42 62q0-30 18-36 18 6 18 36z" fill="#1F7A5A"/><path d="M60 26V12" stroke="#F2B705" stroke-width="4"/><path d="M8 120V34h18v86zM94 120V34h18v86z" fill="#fff"/><path d="M8 34q9-22 18 0zM94 34q9-22 18 0z" fill="#1F7A5A"/><rect x="34" y="84" width="9" height="24" rx="4.5" fill="#002B7F"/><rect x="50" y="84" width="9" height="24" rx="4.5" fill="#002B7F"/><rect x="66" y="84" width="9" height="24" rx="4.5" fill="#002B7F"/><rect x="82" y="84" width="9" height="24" rx="4.5" fill="#002B7F"/></g></svg><span class="tag">State Mosque</span></span>
+              </button>
+              <span class="pop pop-mascot" style="--x:40%;--y:89%;--w:15%"><span class="standee"><img src="/assets/img/compass-mascot@128.webp" alt="" width="128" height="128"></span></span>
+            </div>
+          </div>
+          <svg class="sticker left-0 top-0 size-12 sm:top-20 sm:size-16"><use href="#star"/></svg>
+          <svg class="sticker right-2 top-0 size-10 sm:top-14 sm:size-12"><use href="#star"/></svg>
+          <div class="fact" aria-live="polite">
+            <p class="font-bold" data-fact-title>点击建筑，了解一个有趣的知识</p>
+            <p class="text-base text-inksoft" data-fact-text>Johor Bahru 的五个景点。手绘地图，非按比例绘制。</p>
+            <button type="button" class="btn btn-red mt-3" data-hear hidden>听听这个故事</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- the walk -->
+    <section id="walk" class="walk relative py-20 lg:py-28">
+      <div class="wrap">
+        <h2 class="h2 max-w-[18ch]">漫步 Johor Bahru</h2>
+        <p class="mt-4 max-w-[52ch] text-inksoft">这里的每张图片都是应用的真实界面。跟着虚线走吧。</p>
+      </div>
+
+      <div class="wrap relative mt-16" data-trail>
+        <div class="stage" aria-hidden="true" hidden><div class="sun"></div><div class="device"></div></div>
+        <svg class="trail" aria-hidden="true">
+          <mask id="trail-mask" maskUnits="userSpaceOnUse"><path class="trail-draw" fill="none" stroke="#fff" stroke-width="14"/></mask>
+          <path class="trail-line" mask="url(#trail-mask)" fill="none"/>
+          <g class="hiker" hidden><circle r="20" fill="#F2B705" opacity=".35"/><circle r="10" fill="#CE1126" stroke="#fff" stroke-width="4"/></g>
+        </svg>
+
+        <article class="stop">
+          <div class="stop-copy">
+            <span class="pin" aria-hidden="true"></span>
+            <h3 class="h3">找个地方去走走</h3>
+            <p>附近景点以大图卡片呈现，附有步行或驾车所需时间。可筛选正在营业的地方，或寻找能赚取双倍积分的宝藏景点。</p>
+          </div>
+          <figure class="snap rotate-[-2.5deg]"><img loading="lazy" src="/assets/app/explore.webp" width="640" height="1422" alt="附近景点界面，列出 Larkin Sentral 和 Muzium Tokoh Johor 及距离"></figure>
+        </article>
+
+        <article class="stop stop-flip">
+          <div class="stop-copy">
+            <span class="pin" aria-hidden="true"></span>
+            <h3 class="h3">了解眼前的景点</h3>
+            <p>每个精选景点都有简单介绍和一条值得分享的小知识，点击地图上的景点即可查看。</p>
+          </div>
+          <figure class="snap rotate-2"><img loading="lazy" src="/assets/app/venue.webp" width="640" height="1422" alt="Sultan Abu Bakar State Mosque 页面，附照片和趣味知识"></figure>
+        </article>
+
+        <article class="stop">
+          <div class="stop-copy">
+            <span class="pin" aria-hidden="true"></span>
+            <h3 class="h3">听完故事，再玩问答</h3>
+            <p><span>打开</span> <b>学一学，玩一玩（Learn &amp; play）</b> <span>阅读故事。点击</span> <b>朗读（Read aloud）</b> <span>，手机就会读给你听，然后试试问答吧。</span></p>
+          </div>
+          <figure class="snap rotate-[-3deg]"><img loading="lazy" src="/assets/app/learn.webp" width="640" height="1422" alt="Learn &amp; play 界面，包含清真寺故事、Read aloud 和 Start the quiz 按钮"></figure>
+        </article>
+
+        <article class="stop stop-flip">
+          <div class="stop-copy">
+            <span class="pin" aria-hidden="true"></span>
+            <h3 class="h3">给护照盖章</h3>
+            <p>到访打卡，回答三个问题，印章就是你的。集满一张印章卡（例如需要六个印章的 Johor Bahru Heritage Trail），还能获得额外积分。</p>
+          </div>
+          <figure class="snap rotate-[2.5deg]">
+            <img loading="lazy" src="/assets/app/passport.webp" width="640" height="1422" alt="印章护照，已收集 Heritage Trail 六枚印章中的三枚">
+            <div class="postmark" aria-hidden="true">
+              <svg viewBox="0 0 160 160"><circle cx="80" cy="80" r="74"/><circle cx="80" cy="80" r="62"/><path id="arc" d="M24 80a56 56 0 0 1 112 0" fill="none" stroke="none"/><text><textPath href="#arc" startOffset="50%" text-anchor="middle">JOHOR BAHRU</textPath></text><path class="tick" d="M52 84l20 20 38-42"/></svg>
+            </div>
+          </figure>
+        </article>
+
+        <article class="stop">
+          <div class="stop-copy">
+            <span class="pin" aria-hidden="true"></span>
+            <h3 class="h3">小任务，真奖励</h3>
+            <p>每周任务、等级和连续记录。积分可兑换头像框和徽章。无需支付，只用你赚取的积分。</p>
+          </div>
+          <figure class="snap rotate-[-2deg]"><img loading="lazy" src="/assets/app/missions.webp" width="640" height="1422" alt="任务界面，显示积分、等级和本周任务"></figure>
+        </article>
+
+        <article class="stop stop-flip">
+          <div class="stop-copy">
+            <span class="pin" aria-hidden="true"></span>
+            <h3 class="h3">问问 Cuping</h3>
+            <p>用 English、Bahasa Melayu、中文或 தமிழ் 打字或说话。Cuping 会推荐值得去的地方，包括人少的景点。它也可能出错，并会提醒你。</p>
+          </div>
+          <figure class="snap rotate-2"><img loading="lazy" src="/assets/app/compass.webp" width="640" height="1422" alt="与 Cuping 聊天，它正主动推荐附近的宝藏景点"></figure>
+        </article>
+      </div>
+    </section>
+
+    <!-- video -->
+    <section id="video" class="py-20 lg:py-24">
+      <div class="wrap">
+        <h2 class="h2">看看 JomJohor 怎么用</h2>
+        <iframe class="mt-10 aspect-video w-full rounded-3xl" loading="lazy" src="https://www.youtube-nocookie.com/embed/6Sn8PcxDwGw" title="JomJohor 视频" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <!-- listen as you tour -->
+    <section id="listen" class="bg-navy py-20 text-white lg:py-28">
+      <div class="wrap">
+        <p class="soon">即将推出</p>
+        <h2 class="h2 mt-4 max-w-[16ch]">边走边听</h2>
+        <p class="mt-5 max-w-[56ch] text-white/85">走近一个景点，故事便自动开始播放，让你专心欣赏建筑。现阶段，按下按钮即可听故事。接下来，我们将推出逐个景点自动播放、无需操作的语音导览。</p>
+
+        <div class="mt-12 grid gap-8 lg:grid-cols-[1.1fr_.9fr]" data-player>
+          <div class="self-start overflow-hidden rounded-3xl bg-cream">
+            <svg viewBox="0 0 600 420" class="block w-full" role="img" aria-label="经过 Johor Bahru 三个景点的手绘步行路线">
+              <path d="M0 330q150-40 300 0t300-10v100H0z" fill="#DFF1FA"/>
+              <g fill="#cfe6b8"><circle cx="70" cy="80" r="34"/><circle cx="112" cy="102" r="24"/><circle cx="520" cy="250" r="40"/><circle cx="330" cy="60" r="26"/><circle cx="280" cy="270" r="30"/></g>
+              <path class="route" d="M80 300C120 190 190 250 230 180S330 90 390 140s50 130 140 20" fill="none" stroke="#002B7F" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 14"/>
+              <g class="marks" fill="#fff" stroke="#CE1126" stroke-width="6"><circle cx="80" cy="300" r="15"/><circle cx="309" cy="120" r="15"/><circle cx="530" cy="160" r="15"/></g>
+              <g fill="#000" font-size="19" font-weight="700"><text x="58" y="346">Mosque</text><text x="262" y="92">Grand Palace</text><text x="560" y="128" text-anchor="end">Ibrahim Building</text></g>
+              <g class="walker" transform="translate(80 300)"><circle r="24" fill="#F2B705" opacity=".35" class="halo"/><circle r="11" fill="#CE1126" stroke="#fff" stroke-width="4"/></g>
+              <text x="16" y="404" font-size="14" fill="#535353">示意图，非按比例绘制。</text>
+            </svg>
+          </div>
+
+          <div class="flex flex-col rounded-3xl bg-white p-6 text-ink sm:p-8">
+            <div class="flex gap-1 h-10 items-center" aria-hidden="true" data-wave></div>
+            <h3 class="mt-4 text-2xl font-bold" data-title>海边的清真寺</h3>
+            <p class="mt-1 text-base text-subtext" data-place>Sultan Abu Bakar State Mosque</p>
+            <p class="mt-4 min-h-[13.5em] flex-1" data-story lang="en">The Sultan Abu Bakar State Mosque was built between 1892 and 1900 and is named after Sultan Abu Bakar, who began it. He passed away in 1895, so his son Sultan Ibrahim saw it finished. Its design mixes Victorian and Moorish styles, and it looks out over the Straits of Johor.</p>
+            <div class="mt-6 flex flex-wrap items-center gap-3" data-controls hidden>
+              <button class="btn btn-red btn-lg" type="button" data-play aria-pressed="false" data-stop-label="停止">播放故事</button>
+              <button class="btn btn-white btn-lg" type="button" data-next>下一个景点</button>
+            </div>
+            <p class="mt-3 text-sm text-subtext" data-voice data-no-voice="仅供预览。此浏览器不支持语音，因此会高亮显示文字。" data-voice-error="语音未能启动，你仍可在这里阅读故事。">仅供试听，使用浏览器语音朗读英文故事。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- hidden gems -->
+    <section id="gems" class="relative bg-red py-20 text-white lg:py-28">
+      <svg class="sticker right-[8%] top-10 size-20"><use href="#star"/></svg>
+      <div class="wrap grid gap-12 lg:grid-cols-2">
+        <h2 class="h2 max-w-[14ch]">去人少的地方走走</h2>
+        <ul class="divide-y divide-white/30 text-xl" data-gems>
+          <li class="py-5"><b>双倍积分</b> <span>，适用于团队精选的宝藏景点。</span></li>
+          <li class="py-5"><b>首批探索者徽章</b> <span>，授予每个宝藏景点的前 50 位访客。</span></li>
+          <li class="py-5"><b>每周宝藏景点</b><span>，每周推荐一个值得绕道去看看的安静景点。</span></li>
+          <li class="py-5"><b>猜猜这是哪里</b><span>，每天都有新的照片问答。</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- tourism -->
+    <section class="py-20 lg:py-24">
+      <div class="wrap grid gap-6 lg:grid-cols-2">
+        <h2 class="h2 max-w-[16ch]">为守护 Johor 景点的人而设</h2>
+        <p class="max-w-[52ch] text-xl text-inksoft">管理后台显示游客常去的热门景点和较少到访的冷门景点。工作人员无需发布新版应用，就能更新故事、问答、印章卡和宝藏景点。</p>
+      </div>
+    </section>
+
+    <!-- questions -->
+    <section id="faq" class="bg-sky py-20">
+      <div class="wrap max-w-3xl">
+        <h2 class="h2">常见问题</h2>
+        <div class="mt-8 space-y-3">
+          <details class="card"><summary>有 iPhone 版本吗？</summary><p>App Store 暂无应用，但可在浏览器使用 JomJohor。在 Safari 中打开，点击「分享」，再选「添加到主屏幕」，即可像应用一样全屏打开。通过照片提问需要 Android 应用，因为照片中的人脸须先在手机上模糊处理。</p></details>
+          <details class="card"><summary>需要付费吗？</summary><p>应用内无需付费，奖励可用你赚取的积分兑换。</p></details>
+          <details class="card"><summary>年长游客容易使用吗？</summary><p>这正是我们的目标：大字体、大按钮，问答也不限时。</p></details>
+          <details class="card"><summary>一定要亲自到场才能盖章吗？</summary><p>是的。印章是到访的纪念，所以应用会在景点确认你的打卡。</p></details>
+          <details class="card"><summary>在哪些地方可以使用？</summary><p>Johor。Johor Bahru 率先提供完整的趣味地图、故事和问答。</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="get" class="bg-cream py-20 text-center">
+    <div class="wrap">
+      <img src="/assets/img/logo@192.webp" alt="" width="96" height="96" class="mx-auto rounded-3xl" loading="lazy">
+      <p class="h2 mx-auto mt-6 max-w-[14ch]">Jom，Johor 见！</p>
+      <p class="mt-4 text-inksoft">在浏览器打开，或下载 Android 应用。</p>
+      <p class="mt-10 flex justify-center gap-4 text-base">
+        <a class="navlink flex" href="/zh/privacy">隐私</a>
+        <a class="navlink flex" href="/zh/register-venue">登记您的场所</a>
+      </p>
+      <p class="mt-6 px-5 text-sm text-subtext">© 2026 Raffles University. Developed by Data & AI Center of Excellence, Raffles University. All rights reserved.<br><span>联系方式：</span> <a class="underline" href="mailto:ngchoonching@raffles-university.edu.my">ngchoonching@raffles-university.edu.my</a></p>
+    </div>
+    <!-- i18n:switcher -->
+    <nav class="language-switcher" aria-label="语言">
+      <a href="/" lang="en" hreflang="en">English</a>
+      <a href="/ms" lang="ms" hreflang="ms">Bahasa Melayu</a>
+      <a href="/zh" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">中文</a>
+      <a href="/ta" lang="ta" hreflang="ta">தமிழ்</a>
+    </nav>
+    <!-- /i18n:switcher -->
+  </footer>
+</body>
+</html>
